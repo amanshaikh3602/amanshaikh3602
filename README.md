@@ -1,4 +1,5 @@
 👨‍💻 About Me
+------------------------------------------------------------------------------------------------------------------------------------------
 Passionate Full Stack Java Developer and 3D Web Developer dedicated to building scalable applications and immersive digital experiences.
 I combine powerful backend development with stunning frontend design to create fast, responsive, and visually impressive websites.
 🚀 Full Stack Java Development
